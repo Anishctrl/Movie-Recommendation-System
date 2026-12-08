@@ -60,7 +60,7 @@ Movie-Recommendation-System
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/rai8896/Movie-Recommendation-System.git
+git clone https://github.com/Anishctrl/Movie-Recommendation-System.git
 cd Movie-Recommendation-System
 ```
 
