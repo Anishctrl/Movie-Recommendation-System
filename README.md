@@ -5,9 +5,7 @@ This app recommends 5 similar movies based on the movie selected by the user.
 
 ---
 
-## 🚀 Live Demo
 
-👉 **Live App:** https://movie-recommendation-manishrai.streamlit.app/
 
 ---
 
@@ -103,8 +101,8 @@ joblib
 
 ## 👨‍💻 Author
 
-**Manish Rai**<br>
-M.Tech (Artificial Intelligence) – Delhi Technological University (DTU)<br>
+**Anish Yadav**<br>
+B.Tech CSE
 
   
 
